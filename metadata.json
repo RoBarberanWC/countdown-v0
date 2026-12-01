@@ -1,0 +1,5 @@
+{
+  "name": "Email Countdown Generator",
+  "description": "Generate dynamic GIF and AMP countdown timers for mass emails with no view limits.",
+  "requestFramePermissions": []
+}
